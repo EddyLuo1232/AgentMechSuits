@@ -11,6 +11,7 @@
 <p align="center">
   <a href="https://eddyluo.com/Agent-MechSuits/"><img alt="Project Page" src="https://img.shields.io/badge/Project%20Page-Visit-4F46E5?style=flat-square"></a>
   <a href="https://arxiv.org/pdf/2606.22673"><img alt="Paper" src="https://img.shields.io/badge/arXiv-2606.22673-B31B1B?style=flat-square"></a>
+  <a href="https://huggingface.co/datasets/EddyLuo/MAS"><img alt="Dataset" src="https://img.shields.io/badge/Hugging%20Face-Dataset-FFD21E?logo=huggingface&logoColor=FFD21E"></a>
 </p>
 
 This is the official repository for the paper **Agent MechSuits: Mechanistic Subspace Safety Steering for Multi-Turn CLI Agents**.
@@ -48,6 +49,8 @@ python agentlens.py --openrouter_api_key your_key
 ```
 
 ## 📊 Data
+
+**MAS: Mechanistic Agent Safety Benchmark** is available on [Hugging Face](https://huggingface.co/datasets/EddyLuo/MAS).
 
 MAS contains step-level CLI agent trajectories with labels:
 
